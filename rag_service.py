@@ -126,11 +126,14 @@ class RAGService:
                 docs.extend(local_docs)
                 results["local"] = len(local_docs)
 
-                chunks = self.splitter.split_documents(docs)
-                self.vector_store_manager.add_documents(chunks)
-                self._build_qa_chain()
-                results["total_chunks"] = len(chunks)
-                return results
+        # Always chunk and store — regardless of which sources were requested
+        if docs:
+            chunks = self.splitter.split_documents(docs)
+            self.vector_store_manager.add_documents(chunks)
+            results["total_chunks"] = len(chunks)
+        
+        self._build_qa_chain()
+        return results
 
     # def query(self, question: str, role: Optional[str] = None, team: Optional[str] = None):
     #     if self._qa_chain is None:

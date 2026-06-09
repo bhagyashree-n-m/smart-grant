@@ -11,10 +11,11 @@ EMBEDDING_MODEL = os.getenv(
 )
 
 # Confluence
-CONFLUENCE_URL = os.getenv("CONFLUENCE_URL", "https://your-org.atlassian.net/wiki")
+CONFLUENCE_URL = os.getenv("CONFLUENCE_URL", "https://your-org.atlassian.net")
 CONFLUENCE_USERNAME = os.getenv("CONFLUENCE_USERNAME", "")
 CONFLUENCE_API_TOKEN = os.getenv("CONFLUENCE_API_TOKEN", "")
 CONFLUENCE_SPACE_KEY = os.getenv("CONFLUENCE_SPACE_KEY", "ENG")
+CONFLUENCE_PAGE_ID = os.getenv("CONFLUENCE_PAGE_ID", "")
 
 # Jira
 JIRA_URL = os.getenv("JIRA_URL", "https://your-org.atlassian.net")
