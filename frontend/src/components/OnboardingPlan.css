@@ -1,0 +1,17 @@
+.plan-container { display: flex; flex-direction: column; gap: 24px; }
+
+.plan-form h2 { margin-bottom: 16px; font-size: 1.25rem; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.form-grid > div:first-child { grid-column: 1 / -1; }
+
+.plan-form .primary-btn { margin-top: 8px; }
+
+.plan-output { line-height: 1.7; }
+.plan-output h1 { font-size: 1.5rem; margin-bottom: 12px; }
+.plan-output h2 { font-size: 1.15rem; color: #4f46e5; margin: 20px 0 8px; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; }
+.plan-output p { margin-bottom: 10px; }
+.plan-output ul, .plan-output ol { padding-left: 22px; margin-bottom: 10px; }
+.plan-output li { margin-bottom: 4px; }
+.plan-output table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+.plan-output th, .plan-output td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+.plan-output th { background: #f9fafb; }

@@ -1,0 +1,68 @@
+.app { max-width: 900px; margin: 0 auto; padding: 0 16px 40px; }
+
+.app-header {
+  text-align: center;
+  padding: 32px 0 16px;
+}
+.app-header h1 { font-size: 2rem; color: #1a1a2e; }
+.app-header p { color: #555; margin-top: 6px; }
+
+.tab-nav {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 24px;
+  padding-bottom: 0;
+}
+.tab-btn {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #555;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s;
+}
+.tab-btn.active { color: #4f46e5; border-bottom-color: #4f46e5; font-weight: 600; }
+.tab-btn:hover:not(.active) { color: #333; }
+
+.app-main { min-height: 60vh; }
+
+/* Shared card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 24px;
+}
+
+/* Shared form elements */
+label { display: block; font-weight: 500; margin-bottom: 6px; }
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus, select:focus, textarea:focus { border-color: #4f46e5; }
+
+button.primary-btn {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button.primary-btn:hover { background: #4338ca; }
+button.primary-btn:disabled { background: #a5a3f0; cursor: not-allowed; }
+
+.error { color: #dc2626; margin-top: 8px; font-size: 0.9rem; }
+.success { color: #16a34a; margin-top: 8px; font-size: 0.9rem; }
